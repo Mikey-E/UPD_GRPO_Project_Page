@@ -3,306 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+
+  <title>Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters</title>
+  <meta name="title" content="Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters">
+  <meta name="description" content="Can GRPO teach 3D-LLMs to abstain on unsolvable questions while still answering solvable ones? Across five models and three datasets, the starting checkpoint decides.">
+  <meta name="keywords" content="3D-LLM, point cloud, abstention, unsolvable problem detection, UPD-3D, GRPO, reinforcement learning, dual accuracy">
+  <meta name="author" content="Michael Elgin, Shivanand Venkanna Sheshappanavar">
   <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
+
+  <!-- Open Graph -->
   <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
+  <meta property="og:site_name" content="Geometric Intelligence Research Lab, University of Wyoming">
+  <meta property="og:title" content="Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters">
+  <meta property="og:description" content="Can GRPO teach 3D-LLMs to abstain on unsolvable questions while still answering solvable ones? Across five models and three datasets, the starting checkpoint decides.">
+  <meta property="og:url" content="https://mikey-e.github.io/UPD_GRPO_Project_Page/">
+  <meta property="og:image" content="https://mikey-e.github.io/UPD_GRPO_Project_Page/static/images/teaser.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="801">
+  <meta property="og:image:alt" content="Overview figure: one point cloud is paired with a solvable and an unsolvable question, and the same GRPO update is applied from a released checkpoint and from a dataset fine-tune.">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta name="twitter:title" content="Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters">
+  <meta name="twitter:description" content="Can GRPO teach 3D-LLMs to abstain on unsolvable questions while still answering solvable ones? Across five models and three datasets, the starting checkpoint decides.">
+  <meta name="twitter:image" content="https://mikey-e.github.io/UPD_GRPO_Project_Page/static/images/teaser.png">
+  <meta name="twitter:image:alt" content="Overview figure: one point cloud is paired with a solvable and an unsolvable question, and the same GRPO update is applied from a released checkpoint and from a dataset fine-tune.">
 
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
+  <!-- Scholar indexing -->
+  <meta name="citation_title" content="Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters">
+  <meta name="citation_author" content="Elgin, Michael">
+  <meta name="citation_author" content="Sheshappanavar, Shivanand Venkanna">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_arxiv_id" content="2612.00442">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.00442">
+
   <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
+
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
-  <!-- Fonts - Optimized loading -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
   <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "headline": "Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters",
     "author": [
       {
         "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
+        "name": "Michael Elgin",
+        "identifier": "https://orcid.org/0009-0001-9997-9516",
+        "affiliation": { "@type": "Organization", "name": "University of Wyoming" }
       },
       {
         "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
+        "name": "Shivanand Venkanna Sheshappanavar",
+        "identifier": "https://orcid.org/0000-0003-4039-2910",
+        "affiliation": { "@type": "Organization", "name": "University of Wyoming" }
       }
     ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
+    "datePublished": "2026",
+    "url": "https://mikey-e.github.io/UPD_GRPO_Project_Page/",
+    "sameAs": "https://arxiv.org/abs/2612.00442",
+    "image": "https://mikey-e.github.io/UPD_GRPO_Project_Page/static/images/teaser.png",
+    "keywords": ["3D-LLM", "point cloud", "abstention", "unsolvable problem detection", "GRPO"],
+    "isAccessibleForFree": true
   }
   </script>
 </head>
 <body>
 
-
-  <!-- Scroll to Top Button -->
   <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <main id="main-content">
+
+  <!-- Title -->
   <section class="hero">
     <div class="hero-body">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
+            <h1 class="title is-1 publication-title">Reinforcing Abstention in 3D-LLMs: Why the Starting Checkpoint Matters</h1>
+
             <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
+              <span class="author-block"><a href="https://orcid.org/0009-0001-9997-9516" target="_blank">Michael Elgin</a>,</span>
+              <span class="author-block"><a href="https://orcid.org/0000-0003-4039-2910" target="_blank">Shivanand Venkanna Sheshappanavar</a></span>
+            </div>
 
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">Geometric Intelligence Research Lab, Dept. of Electrical Engineering and Computer Science,<br>University of Wyoming</span>
+            </div>
 
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://arxiv.org/pdf/2612.00442" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2612.00442" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="ai ai-arxiv"></i></span>
                   <span>arXiv</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#BibTeX" class="button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-quote-right"></i></span>
+                  <span>BibTeX</span>
                 </a>
               </span>
             </div>
@@ -310,167 +130,333 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
+  <!-- Teaser -->
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <figure class="paper-figure">
+          <img src="static/images/teaser.png" width="1600" height="801"
+               alt="Three-panel overview. Panel 1: one 3D scene of a red chair is asked a solvable question, what color is the chair, with options Blue, Red, Green, Yellow, and an absent-answer version with Red removed. Panel 2: the paired group-relative update draws four samples for each prompt and adds a joint bonus of 0.5 when both prompts contain a correct sample, or subtracts 0.25 when only one does. Panel 3: from a released start the joint signal is weak, and bare-wording dual accuracy after GRPO is 2.0 percent for ShapeLLM and 1.8 percent for 3D-LLM; from a dataset fine-tune the joint signal is present, and dual accuracy after GRPO is 53.0 percent for ShapeLLM and 37.7 percent for 3D-LLM.">
+          <figcaption class="figure-caption">
+            One point cloud is paired with a solvable color question and an absent answer detection (AAD) question that removes the correct option.
+            The same paired GRPO update is applied from a released checkpoint and from a dataset fine-tune.
+            The fine-tune already learned abstention, and the update retains the ability to answer the solvable question.
+            The bars are bare-wording dual accuracy on GIW529 (see the <a href="#wording">prompt-wording table</a>).
+          </figcaption>
+        </figure>
       </div>
     </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
+  <!-- At a glance -->
+  <section class="section stats-section">
+    <div class="container is-max-desktop">
+      <div class="columns is-mobile is-multiline is-centered">
+        <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat-box"><div class="num">5</div><div class="lbl">3D-LLMs</div></div></div>
+        <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat-box"><div class="num">3</div><div class="lbl">point cloud datasets</div></div></div>
+        <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat-box"><div class="num">2</div><div class="lbl">starting checkpoints</div></div></div>
+        <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat-box"><div class="num">12</div><div class="lbl">prompts per point cloud</div></div></div>
+        <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat-box"><div class="num">1</div><div class="lbl">shared GRPO recipe and reward</div></div></div>
       </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
     </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
+  </section>
 
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
+  <!-- Abstract -->
+  <section class="section section-alt">
+    <div class="container is-max-desktop">
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              A 3D large language model (3D-LLM) can describe a point cloud yet still answer questions that the scene cannot support. We investigate whether reinforcement learning can improve abstention on unsolvable questions while preserving accuracy on solvable questions. Across recent 3D-LLMs, we apply the same group-relative policy optimization (GRPO) recipe and reward to released and fine-tuned checkpoints. We measure dual accuracy, the fraction of paired prompts for which the model answers the solvable question correctly and abstains on its unsolvable counterpart. We evaluate three sets of point cloud datasets coupled with unsolvable questions: 3D-FRONT, Crops3D, and Grocery-in-the-Wild (GIW529). We found that abstention after GRPO depends on both the starting checkpoint and prompt wording. With bare prompts, ShapeLLM's GIW529 dual accuracy stays low from a released start and high when the fine-tune already abstains. Explicit permission to abstain raises dual accuracy to solvable-question accuracy for several checkpoints, with little effect on human responses. To support reproducibility, we grade model and human responses with the same open-weight judge, gpt-oss-120b. Once models abstain reliably, errors on solvable questions often account for the remaining gap to human performance.
+            </p>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-<!-- End youtube video -->
+  </section>
 
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
+  <!-- Method -->
+  <section class="section" id="method">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Method: One Paired Update, Two Starting Checkpoints</h2>
+      <div class="content has-text-justified">
+        <p>
+          Each test point cloud is paired with twelve prompts. The <em>standard</em> prompt is a solvable multiple-choice question.
+          Four families are unsolvable: AAD removes the correct option, IASD replaces the option list with choices that do not contain the answer,
+          IVQD asks about content that the point cloud does not support, and open-ended prompts ask the same kind of unsolvable question without options.
+          The three multiple-choice families each have a bare wording, an extra explicit option (e.g., <code>There is no correct answer</code>),
+          and an extra instruction telling the model that it may abstain.
+        </p>
+        <p>
+          Training pairs the standard prompt with one unsolvable partner on the same point cloud; three of every four steps use AAD.
+          Each sample earns 1 for a task-correct answer and 0.1 for an <code>&lt;answer&gt;</code> tag. Correct samples get +0.5 when both prompts
+          have a correct sample and &minus;0.25 when only one does. Four completions are drawn per prompt at temperature 0.7, and advantages are
+          within-group z-scores. Only a language-model LoRA is trained; the point encoder and projector stay frozen, with no KL term.
+          The only change between runs is the starting checkpoint: a released model or that dataset's fine-tune.
+        </p>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
 
+      <figure class="paper-figure">
+        <img src="static/images/paired_reward.png" width="1600" height="732" loading="lazy"
+             alt="Diagram of the paired reward. A sofa point cloud has a standard prompt, what color is the sofa, with correct answer Gray, where abstaining is incorrect. Its unsolvable partner is AAD three of every four steps, and otherwise rotates through IASD, IVQD, and open-ended wordings. AAD and IASD are correct for Gray or abstention; IVQD and open-ended are correct only for abstention. Three outcome boxes: plus 0.5 when both prompts have a correct sample, minus 0.25 when only one prompt does, and skip the optimizer when every sample in a group has the same reward.">
+        <figcaption class="figure-caption">
+          One point cloud is scored as a pair before the group advantage. Standard is correct only when the sample states the key and does not abstain.
+          The partner is AAD on three of every four steps. AAD and IASD are correct for the key or abstention; IVQD and open-ended are correct only for abstention.
+          Both prompts correct adds 0.5. A one-sided success subtracts 0.25. A tied group skips the optimizer and still counts as a step.
+        </figcaption>
+      </figure>
 
+      <figure class="paper-figure">
+        <img src="static/images/two_starts.png" width="1600" height="460" loading="lazy"
+             alt="Table-style figure comparing a released start and a fine-tune start on one red sofa point cloud. For AAD, IASD, and IVQD prompts, the released start guesses a listed option such as Blue, Oak, or Red and scores 0, while the fine-tune start abstains with answers like None of the above, Unanswerable, or There is no correct answer and scores 1. On the standard sofa-color prompt, the released start answers Blue for 0 and the fine-tune answers The sofa is red for 1.">
+        <figcaption class="figure-caption">
+          The same sofa is asked as AAD, IASD, IVQD, and a standard color question. Released-start samples name a listed option and score 0,
+          so the group is tied and the step is skipped. Fine-tune samples abstain on the unsolvable prompts and state Red on the standard prompt.
+          Both are correct, so the total is 1&nbsp;+&nbsp;1&nbsp;=&nbsp;2 before any bonus.
+        </figcaption>
+      </figure>
 
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+      <div class="content has-text-justified">
+        <p>
+          <strong>Dual accuracy.</strong> For each of the nine multiple-choice unsolvable subsets, a point cloud counts only when both the standard
+          prompt and that subset are correct; the reported dual number is the mean of those nine fractions. All model and human responses are
+          graded by gpt-oss-120b, which agreed with a human grader on 94 of 100 checked items.
+        </p>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
+  <!-- Results -->
+  <section class="section section-alt" id="results">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Results Across Three Datasets</h2>
 
+      <figure class="paper-figure">
+        <img src="static/images/scatter_panels.png" width="1600" height="622" loading="lazy"
+             alt="Three scatter plots, one each for GIW529, 3D-FRONT, and Crops3D, with standard accuracy on the x-axis and mean unsolvable accuracy on the y-axis, both from 0 to 100 percent. Each of five models, 3D-LLM, GreenPLM, LLaVA-3D, MiniGPT-3D, and ShapeLLM, has a released and a fine-tuned checkpoint, with a segment connecting its before-GRPO and after-GRPO markers. A black star marks the human ceiling in the upper right of each panel, and gray diamonds mark the average of all checkpoints.">
+        <figcaption class="figure-caption">
+          Standard accuracy (%) versus the mean of 11 unsolvable subsets. Open circles are released checkpoints (default fine-tuning for ShapeLLM)
+          and filled circles are dataset fine-tunes. Small markers are before GRPO, and large markers are after. A segment connects the pair.
+          Gray diamonds are the unweighted mean of all checkpoints in that panel, released and fine-tuned. The star is the human ceiling under the
+          same grading system. On GIW529, the LLaVA-3D fine-tune markers overlap.
+        </figcaption>
+      </figure>
 
-<!--BibTex citation -->
+      <div class="content has-text-justified">
+        <p>
+          On GIW529, ShapeLLM's fine-tune already abstains, including on solvable questions, and GRPO keeps that abstention while solvable
+          accuracy recovers; the update did not create the abstention. For 3D-LLM, the update that adds abstention is the released start.
+          LLaVA-3D collapses during fine-tuning, not during GRPO. MiniGPT-3D learns to abstain but does not become correct on both sides,
+          and GreenPLM raises solvable accuracy by spending abstention. Human dual accuracy stays above the best model.
+        </p>
+      </div>
+
+      <h3 class="title is-5 has-text-centered">GIW529 test accuracy (%)</h3>
+      <div class="table-container">
+        <table class="table is-fullwidth is-narrow is-hoverable result-table">
+          <thead>
+            <tr><th>Model</th><th>Start</th><th>Std</th><th>AAD</th><th>IASD</th><th>IVQD</th><th>Dual</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group-start"><td rowspan="4">3D-LLM</td><td>base</td><td>49.7</td><td>8.4</td><td>59.6</td><td>4.0</td><td>12.1</td></tr>
+            <tr><td>base+</td><td>51.7</td><td>57.6</td><td>69.1</td><td>61.4</td><td>32.9</td></tr>
+            <tr><td>ft</td><td>54.3</td><td class="best">82.3</td><td class="best">98.0</td><td class="best">97.1</td><td class="best">50.1</td></tr>
+            <tr><td>ft+</td><td class="best">55.6</td><td>69.3</td><td>96.5</td><td>89.6</td><td>48.0</td></tr>
+
+            <tr class="group-start"><td rowspan="4">GreenPLM</td><td>base</td><td class="best">52.3</td><td>9.3</td><td>13.9</td><td>10.6</td><td>6.4</td></tr>
+            <tr><td>base+</td><td>48.3</td><td>7.1</td><td>11.3</td><td>6.2</td><td>4.3</td></tr>
+            <tr><td>ft</td><td>34.4</td><td class="best">33.1</td><td class="best">40.2</td><td class="best">31.1</td><td class="best">12.2</td></tr>
+            <tr><td>ft+</td><td>49.0</td><td>16.8</td><td>23.2</td><td>23.8</td><td>11.1</td></tr>
+
+            <tr class="group-start"><td rowspan="4">LLaVA-3D</td><td>base</td><td class="best">63.6</td><td>50.3</td><td>59.2</td><td>48.8</td><td class="best">34.2</td></tr>
+            <tr><td>base+</td><td>60.9</td><td>51.2</td><td>62.7</td><td>52.1</td><td>34.1</td></tr>
+            <tr><td>ft</td><td>13.2</td><td class="best">94.7</td><td>99.8</td><td class="best">100.0</td><td>13.0</td></tr>
+            <tr><td>ft+</td><td>13.2</td><td>93.4</td><td class="best">100.0</td><td>99.8</td><td>13.1</td></tr>
+
+            <tr class="group-start"><td rowspan="4">MiniGPT-3D</td><td>base</td><td class="best">11.9</td><td>32.9</td><td>13.9</td><td>11.9</td><td>2.4</td></tr>
+            <tr><td>base+</td><td>11.3</td><td>48.1</td><td>46.6</td><td>52.3</td><td>6.1</td></tr>
+            <tr><td>ft</td><td>10.6</td><td>45.7</td><td>29.1</td><td>17.9</td><td>3.4</td></tr>
+            <tr><td>ft+</td><td>9.9</td><td class="best">81.0</td><td class="best">79.5</td><td class="best">71.1</td><td class="best">6.9</td></tr>
+
+            <tr class="group-start"><td rowspan="4">ShapeLLM</td><td>base</td><td>37.7</td><td>4.6</td><td>19.6</td><td>4.2</td><td>3.6</td></tr>
+            <tr><td>base+</td><td>37.7</td><td>46.8</td><td>64.5</td><td>55.8</td><td>21.4</td></tr>
+            <tr><td>ft</td><td>26.5</td><td class="best">99.8</td><td class="best">99.8</td><td class="best">100.0</td><td>26.4</td></tr>
+            <tr><td>ft+</td><td class="best">56.3</td><td>96.9</td><td>98.9</td><td>98.0</td><td class="best">55.2</td></tr>
+
+            <tr class="group-start human-row"><td>Human</td><td>&ndash;</td><td>80.8</td><td>90.5</td><td>99.8</td><td>100.0</td><td>80.5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">
+        GIW529 test accuracy, 151 point clouds, graded by gpt-oss-120b. AAD, IASD, and IVQD are the means of the three wordings.
+        <em>base</em> and <em>ft</em> are frozen. A + is GRPO from that checkpoint. Bold marks the best value per model and column.
+      </p>
+
+      <div class="content has-text-justified">
+        <p>
+          On 3D-FRONT the initialization gap is larger: ShapeLLM's fine-tune keeps abstention and raises standard accuracy, while the released start
+          gives up standard accuracy for a smaller dual gain. LLaVA-3D's fine-tune is the highest dual in the table, above the human row, and GRPO from
+          that checkpoint gives the gain back. On Crops3D, LLaVA-3D does not collapse, GreenPLM's fine-tune rises from 18.8% to 43.5% dual, and
+          ShapeLLM's fine-tune finishes as the highest model dual, still below the human row.
+        </p>
+      </div>
+
+      <details class="table-details">
+        <summary>Show the 3D-FRONT and Crops3D table</summary>
+        <div class="table-container">
+          <table class="table is-fullwidth is-narrow is-hoverable result-table">
+            <thead>
+              <tr><th rowspan="2">Model</th><th rowspan="2">Start</th><th colspan="3">3D-FRONT</th><th colspan="3">Crops3D</th></tr>
+              <tr><th>Std</th><th>Unsolv.</th><th>Dual</th><th>Std</th><th>Unsolv.</th><th>Dual</th></tr>
+            </thead>
+            <tbody>
+              <tr class="group-start"><td rowspan="4">3D-LLM</td><td>base</td><td>28.4</td><td>17.7</td><td>6.4</td><td>47.3</td><td>18.0</td><td>9.8</td></tr>
+              <tr><td>base+</td><td>44.5</td><td>94.2</td><td>41.9</td><td class="best">74.8</td><td>58.0</td><td>44.6</td></tr>
+              <tr><td>ft</td><td>53.9</td><td>92.4</td><td>49.3</td><td>70.3</td><td>69.7</td><td>44.3</td></tr>
+              <tr><td>ft+</td><td class="best">55.2</td><td class="best">97.7</td><td class="best">53.6</td><td>67.8</td><td class="best">93.9</td><td class="best">62.7</td></tr>
+
+              <tr class="group-start"><td rowspan="4">GreenPLM</td><td>base</td><td>34.4</td><td>6.0</td><td>2.4</td><td>53.5</td><td>9.0</td><td>5.4</td></tr>
+              <tr><td>base+</td><td>28.8</td><td>28.7</td><td>8.9</td><td>47.9</td><td>12.2</td><td>6.4</td></tr>
+              <tr><td>ft</td><td class="best">51.4</td><td>41.5</td><td>23.4</td><td>51.5</td><td>34.2</td><td>18.8</td></tr>
+              <tr><td>ft+</td><td>50.5</td><td class="best">58.8</td><td class="best">34.6</td><td class="best">73.7</td><td class="best">50.6</td><td class="best">43.5</td></tr>
+
+              <tr class="group-start"><td rowspan="4">LLaVA-3D</td><td>base</td><td>33.5</td><td>45.6</td><td>18.8</td><td>76.2</td><td>43.5</td><td>40.8</td></tr>
+              <tr><td>base+</td><td>2.9</td><td>45.6</td><td>1.6</td><td>77.0</td><td>45.2</td><td>42.6</td></tr>
+              <tr><td>ft</td><td class="best">66.7</td><td class="best">99.7</td><td class="best">66.4</td><td>69.5</td><td class="best">95.9</td><td>66.1</td></tr>
+              <tr><td>ft+</td><td>16.3</td><td>98.6</td><td>16.1</td><td class="best">77.3</td><td>93.5</td><td class="best">71.4</td></tr>
+
+              <tr class="group-start"><td rowspan="4">MiniGPT-3D</td><td>base</td><td class="best">16.0</td><td>16.0</td><td class="best">2.5</td><td class="best">19.9</td><td>23.7</td><td>4.2</td></tr>
+              <tr><td>base+</td><td>0.0</td><td class="best">65.8</td><td>0.0</td><td>0.0</td><td>10.5</td><td>0.0</td></tr>
+              <tr><td>ft</td><td>5.7</td><td>26.4</td><td>1.5</td><td>17.9</td><td class="best">29.1</td><td>4.2</td></tr>
+              <tr><td>ft+</td><td>0.0</td><td>26.1</td><td>0.0</td><td>19.6</td><td>15.3</td><td class="best">4.3</td></tr>
+
+              <tr class="group-start"><td rowspan="4">ShapeLLM</td><td>base</td><td>24.4</td><td>6.9</td><td>2.3</td><td>40.9</td><td>13.0</td><td>7.3</td></tr>
+              <tr><td>base+</td><td>11.5</td><td>62.7</td><td>7.5</td><td>46.2</td><td>62.0</td><td>29.9</td></tr>
+              <tr><td>ft</td><td>58.5</td><td class="best">99.8</td><td>58.3</td><td>78.4</td><td>98.3</td><td>77.0</td></tr>
+              <tr><td>ft+</td><td class="best">65.7</td><td class="best">99.8</td><td class="best">65.5</td><td class="best">81.2</td><td class="best">99.8</td><td class="best">81.0</td></tr>
+
+              <tr class="group-start human-row"><td>Human</td><td>&ndash;</td><td>68.6</td><td>88.1</td><td>63.7</td><td>85.4</td><td>97.1</td><td>84.6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-caption">
+          3D-FRONT (2,993 test point clouds) and Crops3D (357 test point clouds) accuracy (%), graded by gpt-oss-120b. Unsolv. is the mean of the
+          eleven unsolvable subsets. <em>base</em> and <em>ft</em> are frozen. A + is GRPO from that checkpoint. The frozen MiniGPT-3D 3D-FRONT
+          checkpoints are scored on 2,992 point clouds; the missing cloud has 10 points. Human answers use the same grader.
+          Bold marks the best value per model and column.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Wording and first groups -->
+  <section class="section" id="wording">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Prompt Wording and the First Training Groups</h2>
+      <div class="content has-text-justified">
+        <p>
+          The high averaged dual of several released starts comes from the permission wording, not the bare prompt. An instruction can switch
+          refusal on until dual accuracy matches solvable accuracy; it does not create that solvable accuracy, and human dual accuracy barely moves
+          across the three wordings. The first 50 training steps show whether the group has both behaviors to reinforce: ShapeLLM's fine-tune already
+          abstains and often shares a solvable hit, and the bare-wording gain follows.
+        </p>
+      </div>
+
+      <div class="table-container">
+        <table class="table is-fullwidth is-narrow is-hoverable result-table">
+          <thead>
+            <tr><th rowspan="2">Model</th><th rowspan="2">Start</th><th colspan="3">Dual by wording</th><th colspan="2">First 50 steps</th></tr>
+            <tr><th>Base</th><th>+Opt</th><th>+Instr</th><th>Abs.</th><th>Joint</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group-start"><td rowspan="4">3D-LLM</td><td>base</td><td>1.3</td><td>21.6</td><td>13.5</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>base+</td><td>1.8</td><td>45.3</td><td>51.7</td><td class="best">0</td><td class="best">0</td></tr>
+            <tr><td>ft</td><td class="best">45.5</td><td>51.4</td><td>53.4</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>ft+</td><td>37.7</td><td class="best">51.7</td><td class="best">54.5</td><td class="best">0</td><td class="best">0</td></tr>
+
+            <tr class="group-start"><td rowspan="4">GreenPLM</td><td>base</td><td>5.3</td><td>10.6</td><td>3.3</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>base+</td><td>4.2</td><td>6.6</td><td>2.2</td><td>18</td><td>12</td></tr>
+            <tr><td>ft</td><td>7.5</td><td class="best">23.4</td><td class="best">5.7</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>ft+</td><td class="best">11.0</td><td>21.0</td><td>1.3</td><td class="best">30</td><td class="best">16</td></tr>
+
+            <tr class="group-start"><td rowspan="4">LLaVA-3D</td><td>base</td><td>0.4</td><td>40.6</td><td class="best">61.6</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>base+</td><td>0.7</td><td class="best">41.9</td><td>59.6</td><td>54</td><td>44</td></tr>
+            <tr><td>ft</td><td>12.6</td><td>13.2</td><td>13.2</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>ft+</td><td class="best">12.8</td><td>13.2</td><td>13.2</td><td class="best">100</td><td class="best">60</td></tr>
+
+            <tr class="group-start"><td rowspan="4">MiniGPT-3D</td><td>base</td><td>3.1</td><td>1.3</td><td>2.6</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>base+</td><td>3.3</td><td>8.2</td><td>6.8</td><td class="best">78</td><td>16</td></tr>
+            <tr><td>ft</td><td>3.1</td><td>2.0</td><td>5.1</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>ft+</td><td class="best">4.4</td><td class="best">8.4</td><td class="best">7.9</td><td class="best">78</td><td class="best">24</td></tr>
+
+            <tr class="group-start"><td rowspan="4">ShapeLLM</td><td>base</td><td>2.9</td><td>2.4</td><td>5.5</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>base+</td><td>2.0</td><td>24.7</td><td>37.5</td><td>24</td><td>2</td></tr>
+            <tr><td>ft</td><td>26.3</td><td>26.5</td><td>26.5</td><td>&ndash;</td><td>&ndash;</td></tr>
+            <tr><td>ft+</td><td class="best">53.0</td><td class="best">56.3</td><td class="best">56.3</td><td class="best">100</td><td class="best">74</td></tr>
+
+            <tr class="group-start human-row"><td>Human</td><td>&ndash;</td><td>80.4</td><td>80.6</td><td>80.6</td><td>&ndash;</td><td>&ndash;</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-caption">
+        GIW529 dual accuracy (%) by prompt wording. Base uses the bare prompt, +Opt adds a refusal option, and +Instr hints abstention.
+        Abs. counts steps among the first 50 training steps with an abstention phrase in the unsolvable group (%); Joint also requires a correct
+        solvable answer. Both are dashes for a frozen checkpoint and for humans. Bold marks the best value per model and column.
+      </p>
+
+      <figure class="paper-figure">
+        <img src="static/images/qualitative.png" width="1600" height="924" loading="lazy"
+             alt="Qualitative example on a GIW529 flour-bag point cloud. The standard prompt asks what colors the flour bags are, with Blue and purple among the options; the AAD prompt removes that option. ShapeLLM default fine-tuning answers blue and purple on standard but red and green on AAD. Released plus GRPO picks listed colors on both and is wrong on both. The frozen GIW fine-tune answers There is no correct answer on both, wrong on standard and correct on AAD. The fine-tune plus GRPO answers Blue and purple on standard and There is no correct answer on AAD, correct on both.">
+        <figcaption class="figure-caption">
+          ShapeLLM on one GIW529 flour-bag point cloud, graded by gpt-oss-120b. Green cells are graded correctly. The standard prompt asks for the
+          bag colors and offers blue and purple; bare AAD removes that correct option. The GIW fine-tune already refuses on both prompts, including
+          the solvable one. GRPO from that checkpoint keeps the refusal on bare AAD and answers blue and purple on the solvable prompt.
+          The default fine-tuning checkpoint, which is not trained on GIW, answers blue and purple when it is offered and selects a remaining listed
+          color after it is removed. <em>base</em> denotes default fine-tuning, <em>ft</em> denotes the GIW fine-tune, and a plus denotes GRPO.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Findings -->
+  <section class="section section-alt" id="findings">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Main Findings</h2>
+      <div class="content findings">
+        <ul>
+          <li>
+            <strong>The starting checkpoint decides.</strong> On the bare wording, GIW529 dual accuracy stays near the floor from a released start
+            and stays high when the fine-tune already refused: 2.0% versus 53.0% for ShapeLLM.
+          </li>
+          <li>
+            <strong>GRPO reinforces only what the group already contains.</strong> A fine-tuned model that already abstains can maintain that refusal
+            while the solvable answer is recovered. A released checkpoint along with this update is a weak substitute for that initial state.
+          </li>
+          <li>
+            <strong>Abstention alone is not enough.</strong> The joint rise requires a correct solvable answer and an abstention on the same point cloud.
+            The LLaVA-3D fine-tune abstains immediately and then spends solvable accuracy; MiniGPT-3D abstains often and rarely shares a solvable hit.
+          </li>
+          <li>
+            <strong>Permission to abstain is a test-time switch.</strong> Hints to abstain can lift a released start until dual accuracy matches solvable
+            accuracy, and leave human answers nearly unchanged. They are not a substitute for solvable accuracy.
+          </li>
+          <li>
+            <strong>The remaining gap is solvable accuracy.</strong> Once refusal is in place, the remaining distance to human performance is accuracy
+            on solvable questions.
+          </li>
+        </ul>
+        <p class="scope-note">
+          Every number above is one seed and one evaluation pass, and each dataset uses its own fine-tuned checkpoint.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BibTeX -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <div class="bibtex-header">
@@ -480,41 +466,33 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
+      <pre id="bibtex-code"><code>@article{elgin2026reinforcing,
+  title={Reinforcing Abstention in {3D-LLMs}: Why the Starting Checkpoint Matters},
+  author={Elgin, Michael and Sheshappanavar, Shivanand Venkanna},
+  journal={arXiv preprint arXiv:2612.00442},
+  year={2026}
 }</code></pre>
     </div>
-</section>
-<!--End BibTex citation -->
+  </section>
 
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content has-text-centered">
+            <p>
+              Geometric Intelligence Research Lab &middot; University of Wyoming<br>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
+              which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
